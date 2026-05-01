@@ -2,11 +2,11 @@
 # allegrex.sh by Francisco Javier Trujillo Mata (fjtrujy@gmail.com)
 
 ## Download the source code.
-REPO_URL="https://github.com/pspdev/psptoolchain-allegrex"
+REPO_URL="https://github.com/adamscott/psptoolchain-allegrex"
 REPO_FOLDER="psptoolchain-allegrex"
 
 # Checking if a specific TAG has been selected, it is passed using parameter $1
-[  -z "$1" ] && REPO_REFERENCE="main" || REPO_REFERENCE=$1
+[  -z "$1" ] && REPO_REFERENCE="fix-macport" || REPO_REFERENCE=$1
 echo "Using repo reference $REPO_REFERENCE"
 
 if test ! -d "$REPO_FOLDER"; then
